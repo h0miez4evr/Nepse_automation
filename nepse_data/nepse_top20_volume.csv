@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-11-30,20,SANIMA,Sanima Bank Limited,171,407.4,130296
+2026-11-30,19,API,Api Power Company Ltd.,697,318.0,130501
+2026-11-30,18,HIDCLP,Hydorelectricity Investment and Development Company Limited Promoter,8111,185.0,133269
+2026-11-30,17,BHL,Balephi Hydropower Limited,8055,220.0,134585
+2026-11-30,16,AKJCL,Ankhu Khola Jalvidhyut Company Ltd,2788,323.9,137930
+2026-11-30,15,NICA,NIC Asia Bank Ltd.,139,259.9,151839
+2026-11-30,14,NMB,NMB Bank Limited,238,277.5,162063
+2026-11-30,13,CZBIL,Citizens Bank International Limited,348,225.0,165827
+2026-11-30,12,PCBL,Prime Commercial Bank Ltd.,357,280.0,166020
+2026-11-30,11,SBI,Nepal SBI Bank Limited,135,439.7,174707
+2026-11-30,10,ADBL,Agricultural Development Bank Limited,397,343.9,208022
+2026-11-30,9,KBL,Kumari Bank Limited,142,232.4,217639
+2026-11-30,8,HURJA,Himalaya Urja Bikas Company Limited,2824,282.5,219521
+2026-11-30,7,GBIME,Global IME Bank Limited,341,277.5,224676
+2026-11-30,6,LBBL,Lumbini Bikas Bank Ltd.,358,553.0,230296
+2026-11-30,5,PHCL,Peoples Hydropower Company Limited,8133,376.9,259177
+2026-11-30,4,GHL,Ghalemdi Hydro Limited,2806,313.5,328116
+2026-11-30,3,CFCL,Central Finance Co. Ltd.,245,550.0,337093
+2026-11-30,2,LSL,Laxmi Sunrise Bank Limited,141,275.0,371470
+2026-11-30,1,CITY,City Hotel Limited,9173,319.0,381159
 2026-11-27,20,SHPC,Sanima Mai Hydropower Ltd.,591,577.2,165262
 2026-11-27,19,NIMB,Nepal Investment Mega Bank Limited,132,207.0,167103
 2026-11-27,18,AKJCL,Ankhu Khola Jalvidhyut Company Ltd,2788,327.0,172397

@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,point_change,percentage_change
+2026-11-30,20,RBBD83,8.5% RBBL Debenture 2083,8003,1030.0,1030.0,14.0,1.38
+2026-11-30,19,NHDL,Nepal Hydro Developers Ltd.,2769,650.0,650.0,8.9,1.39
+2026-11-30,18,SRBLD83,10.25% Sunrise Bank Debenture 2083,2878,1030.0,1030.0,14.9,1.47
+2026-11-30,17,JFL,Janaki Finance Company Limited,250,268.0,268.0,4.2,1.59
+2026-11-30,16,BFC,Best Finance Company Ltd.,227,490.6,490.6,7.7,1.59
+2026-11-30,15,NADEP,Nadep Laghubittiya bittya Sanstha Ltd.,2784,612.0,612.0,11.0,1.83
+2026-11-30,14,PBD88,10% Prime Debenture 2088,8097,1237.7,1237.7,22.7,1.87
+2026-11-30,13,BGWT,Bhagawati Hydropower Development Company Limited,9214,524.0,524.0,10.1,1.97
+2026-11-30,12,LBBL,Lumbini Bikas Bank Ltd.,358,553.0,553.0,10.8,1.99
+2026-11-30,11,NICSF,NIC Asia Select Fund 30,4967,9.0,9.0,0.2,2.27
+2026-11-30,10,NIMBD90,10% NIMB Debenture 2090,9243,1287.7,1287.7,32.7,2.61
+2026-11-30,9,SBID89,9% Nepal SBI Bank Rinpatra 2089,9211,1202.0,1202.0,33.9,2.9
+2026-11-30,8,SIGS2,Siddhartha Investment Growth Scheme - 2,2859,9.46,9.46,0.27,2.94
+2026-11-30,7,LBBLD89,11% L.B.B.L. Debenture 2089,9197,1325.0,1325.0,38.0,2.95
+2026-11-30,6,CBLD88,Civil Bank Debenture 2088,8043,1215.0,1215.0,35.0,2.97
+2026-11-30,5,CIZBD90,10% Citizens Bank Debenture 2090,9231,1272.0,1272.0,37.0,3.0
+2026-11-30,4,MMKJL,Mathillo Mailun Khola Jalvidhyut Limited,9217,406.0,406.0,12.3,3.12
+2026-11-30,3,EBLD91,Everest Bank Limited Debenture 2091,9255,1225.0,1225.0,44.0,3.73
+2026-11-30,2,NMBHF2,NMB Hybrid Fund L- II,9254,9.37,9.37,0.34,3.77
+2026-11-30,1,CITY,City Hotel Limited,9173,319.0,319.0,13.0,4.25
 2026-11-27,20,PRIN,Prabhu Insurance Ltd.,184,599.0,599.0,10.8,1.84
 2026-11-27,19,NWCL,Nepal Warehousing Company Limited ,9233,443.5,443.5,8.5,1.95
 2026-11-27,18,GWFD83,12 % Goodwill Finance Limited Debenture 2083,2883,1070.0,1070.0,21.0,2.0

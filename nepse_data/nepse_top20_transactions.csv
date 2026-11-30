@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,total_trades
+2026-11-30,20,SAHAS,Sahas Urja Limited,8021,750.4,427
+2026-11-30,19,SOPL,Sopan Pharmaceuticals Limited,9336,542.0,433
+2026-11-30,18,KAHL,Kalanga Hydro Limited,9346,409.0,442
+2026-11-30,17,SYPNL,SY Panel Nepal Limited,9303,1170.0,457
+2026-11-30,16,HDL,Himalayan Distillery Limited,235,1338.0,479
+2026-11-30,15,HBL,Himalayan Bank Limited,134,203.5,480
+2026-11-30,14,LSL,Laxmi Sunrise Bank Limited,141,275.0,492
+2026-11-30,13,PHCL,Peoples Hydropower Company Limited,8133,376.9,523
+2026-11-30,12,GHL,Ghalemdi Hydro Limited,2806,313.5,533
+2026-11-30,11,GBIME,Global IME Bank Limited,341,277.5,535
+2026-11-30,10,PCIL,Palpa Cement Industries Limited,9330,517.0,539
+2026-11-30,9,LBBL,Lumbini Bikas Bank Ltd.,358,553.0,569
+2026-11-30,8,SOHL,Solu Hydropower Limited,9311,617.9,604
+2026-11-30,7,CFCL,Central Finance Co. Ltd.,245,550.0,607
+2026-11-30,6,HURJA,Himalaya Urja Bikas Company Limited,2824,282.5,620
+2026-11-30,5,SGHL,Sanigad Hydro Limited,9345,464.0,634
+2026-11-30,4,NICA,NIC Asia Bank Ltd.,139,259.9,725
+2026-11-30,3,BENH,Beni Hydropower Project Limited,9356,755.0,735
+2026-11-30,2,HRL,Himalayan Reinsurance Limited,9234,466.7,745
+2026-11-30,1,CITY,City Hotel Limited,9173,319.0,1155
 2026-11-27,20,HRL,Himalayan Reinsurance Limited,9234,474.0,419
 2026-11-27,19,SHPC,Sanima Mai Hydropower Ltd.,591,577.2,423
 2026-11-27,18,API,Api Power Company Ltd.,697,316.8,425
