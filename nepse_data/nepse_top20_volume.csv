@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-12-02,20,HURJA,Himalaya Urja Bikas Company Limited,2824,282.0,91781
+2026-12-02,19,PHCL,Peoples Hydropower Company Limited,8133,382.0,96149
+2026-12-02,18,API,Api Power Company Ltd.,697,321.9,104734
+2026-12-02,17,SEF,Siddhartha Equity Fund,2770,10.1,115914
+2026-12-02,16,RBBD89,6% RBBL Debenture 2089,9359,1105.0,138377
+2026-12-02,15,LSL,Laxmi Sunrise Bank Limited,141,282.1,139073
+2026-12-02,14,NMB,NMB Bank Limited,238,282.0,141437
+2026-12-02,13,SBI,Nepal SBI Bank Limited,135,445.0,182756
+2026-12-02,12,GHL,Ghalemdi Hydro Limited,2806,322.0,195183
+2026-12-02,11,RFPL,River Falls Power Limited,8066,387.1,198595
+2026-12-02,10,CZBIL,Citizens Bank International Limited,348,228.0,221675
+2026-12-02,9,NBL,Nepal Bank Limited,517,322.3,234145
+2026-12-02,8,SIGS2,Siddhartha Investment Growth Scheme - 2,2859,9.9,252600
+2026-12-02,7,PCBL,Prime Commercial Bank Ltd.,357,288.9,262985
+2026-12-02,6,GBIME,Global IME Bank Limited,341,283.0,263040
+2026-12-02,5,HBL,Himalayan Bank Limited,134,209.6,301977
+2026-12-02,4,ADBL,Agricultural Development Bank Limited,397,360.0,324016
+2026-12-02,3,PRVU,Prabhu  Bank Limited,255,192.0,339072
+2026-12-02,2,NIMB,Nepal Investment Mega Bank Limited,132,213.7,369091
+2026-12-02,1,KBL,Kumari Bank Limited,142,240.0,788234
 2026-11-30,20,SANIMA,Sanima Bank Limited,171,407.4,130296
 2026-11-30,19,API,Api Power Company Ltd.,697,318.0,130501
 2026-11-30,18,HIDCLP,Hydorelectricity Investment and Development Company Limited Promoter,8111,185.0,133269

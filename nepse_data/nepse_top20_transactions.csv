@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,total_trades
+2026-12-02,20,SOHL,Solu Hydropower Limited,9311,624.9,283
+2026-12-02,19,RFPL,River Falls Power Limited,8066,387.1,288
+2026-12-02,18,GHL,Ghalemdi Hydro Limited,2806,322.0,295
+2026-12-02,17,NMB,NMB Bank Limited,238,282.0,296
+2026-12-02,16,SAHAS,Sahas Urja Limited,8021,756.5,312
+2026-12-02,15,CZBIL,Citizens Bank International Limited,348,228.0,357
+2026-12-02,14,SGHL,Sanigad Hydro Limited,9345,469.9,363
+2026-12-02,13,BENH,Beni Hydropower Project Limited,9356,746.9,386
+2026-12-02,12,SIPD,Shikhar power Development Limited,9329,518.0,399
+2026-12-02,11,PCBL,Prime Commercial Bank Ltd.,357,288.9,476
+2026-12-02,10,NBL,Nepal Bank Limited,517,322.3,513
+2026-12-02,9,RSML,Reliance Spinning Mills Limited,9306,2814.0,532
+2026-12-02,8,SYPNL,SY Panel Nepal Limited,9303,1119.0,548
+2026-12-02,7,ADBL,Agricultural Development Bank Limited,397,360.0,559
+2026-12-02,6,GBIME,Global IME Bank Limited,341,283.0,659
+2026-12-02,5,PRVU,Prabhu  Bank Limited,255,192.0,723
+2026-12-02,4,NIMB,Nepal Investment Mega Bank Limited,132,213.7,743
+2026-12-02,3,HBL,Himalayan Bank Limited,134,209.6,829
+2026-12-02,2,KBL,Kumari Bank Limited,142,240.0,1183
+2026-12-02,1,RBBD89,6% RBBL Debenture 2089,9359,1105.0,1413
 2026-11-30,20,SAHAS,Sahas Urja Limited,8021,750.4,427
 2026-11-30,19,SOPL,Sopan Pharmaceuticals Limited,9336,542.0,433
 2026-11-30,18,KAHL,Kalanga Hydro Limited,9346,409.0,442
