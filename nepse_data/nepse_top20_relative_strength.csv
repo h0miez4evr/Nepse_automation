@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,percentage_change,point_change,market_avg_pct_change,relative_strength
+2026-12-03,20,MMKJL,Mathillo Mailun Khola Jalvidhyut Limited,9217,401.0,401.0,1.52,6.0,1.03,0.49
+2026-12-03,19,MKCL,Muktinath Krishi Company Limited,9230,635.0,635.0,1.6,10.0,1.03,0.57
+2026-12-03,18,MLBBL,Mithila LaghuBitta Bittiya Sanstha Limited,601,913.8,913.8,1.65,14.8,1.03,0.62
+2026-12-03,17,RMF1,RBB Mutual Fund 1,4968,9.3,9.3,1.75,0.16,1.03,0.72
+2026-12-03,16,ICFCD88,9% ICFC Finance Limited Debenture 2088,9249,1200.0,1200.0,2.04,24.0,1.03,1.01
+2026-12-03,15,LUK,Laxmi Unnati Kosh,2902,9.8,9.8,2.08,0.2,1.03,1.05
+2026-12-03,14,GSY,Garima Samriddhi Yojana,9248,9.4,9.4,2.17,0.2,1.03,1.14
+2026-12-03,13,GBIME,Global IME Bank Limited,341,288.3,288.3,2.23,6.3,1.03,1.2
+2026-12-03,12,ICFCD89,8% ICFC Finance Limited Debenture 2089,9327,1178.0,1178.0,2.26,26.0,1.03,1.23
+2026-12-03,11,PBLD84,10% Prabhu Bank Debenture 2084 ,2904,1086.0,1086.0,2.45,26.0,1.03,1.42
+2026-12-03,10,SAEF2,Sanima Equity Fund-2,9349,9.38,9.38,2.63,0.24,1.03,1.6
+2026-12-03,9,SIGS3,Siddhartha Investment Growth Scheme 3,9182,11.12,11.12,2.96,0.32,1.03,1.93
+2026-12-03,8,GIBF1,Global IME Balanced Fund-1,8106,10.4,10.4,2.97,0.3,1.03,1.94
+2026-12-03,7,MNMF2,Muktinath Mutual Fund 2,9358,9.27,9.27,3.0,0.27,1.03,1.97
+2026-12-03,6,NMBUR93/94,NMB Energy Bond 4% - 2093/94 ,8105,979.5,979.5,3.0,28.5,1.03,1.97
+2026-12-03,5,EBLD91,Everest Bank Limited Debenture 2091,9255,1225.7,1225.7,3.0,35.7,1.03,1.97
+2026-12-03,4,NIBD84,8.5% Nepal Investment Bank Debenture 2084,2931,1070.0,1070.0,3.35,34.7,1.03,2.32
+2026-12-03,3,KBSH,Kutheli Bukhari Small Hydropower Limited,9196,937.0,937.0,5.28,47.0,1.03,4.25
+2026-12-03,2,MFLD85,9.5% Manjushree Finance Limited Debenture 2085,2932,1140.0,1140.0,5.53,59.7,1.03,4.5
+2026-12-03,1,SINDU,Sindhu Bikash Bank Ltd,561,440.0,440.0,7.84,32.0,1.03,6.81
 2026-12-02,20,CFCL,Central Finance Co. Ltd.,245,555.0,,1.8,9.8,0.95,0.85
 2026-12-02,19,TTL,Trade Tower Limited,9262,523.2,,1.97,10.1,0.95,1.02
 2026-12-02,18,NABBC,Narayani Development Bank Limited,172,622.0,,1.97,12.0,0.95,1.02
