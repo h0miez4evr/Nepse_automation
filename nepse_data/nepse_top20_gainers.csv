@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,point_change,percentage_change
+2026-12-04,20,BFC,Best Finance Company Ltd.,227,504.0,504.0,13.0,2.65
+2026-12-04,19,SFEF,Sunrise Focused Equity Fund,9154,9.2,9.2,0.25,2.79
+2026-12-04,18,NADEP,Nadep Laghubittiya bittya Sanstha Ltd.,2784,607.0,607.0,17.0,2.88
+2026-12-04,17,CBLD88,Civil Bank Debenture 2088,8043,1240.7,1240.7,34.7,2.88
+2026-12-04,16,SBID89,9% Nepal SBI Bank Rinpatra 2089,9211,1205.0,1205.0,34.0,2.9
+2026-12-04,15,DLBS,Dhaulagiri Laghubitta Bittiya Sanstha Limited,8123,990.0,990.0,28.0,2.91
+2026-12-04,14,HLICF,HLI Large Cap Fund,9290,8.75,8.75,0.25,2.94
+2026-12-04,13,MLBLD89,11% Mahalaxmi Debenture 2089,9195,1358.5,1358.5,39.5,2.99
+2026-12-04,12,PBLD86,10.25% Prabhu Bank  Debenture 2086,2875,1145.1,1145.1,33.3,3.0
+2026-12-04,11,BOKD86KA,"BOK Debenture 2086 ""KA""",9136,1160.8,1160.8,33.8,3.0
+2026-12-04,10,PURE,Pure Energy Limited,9258,690.0,690.0,25.0,3.76
+2026-12-04,9,BENH,Beni Hydropower Project Limited,9356,746.0,746.0,27.0,3.76
+2026-12-04,8,RSY2,Reliable Samriddhi Yojana -2,9351,9.47,9.47,0.36,3.95
+2026-12-04,7,SNORL,Snow Rivers Limited,9344,676.1,676.1,26.0,4.0
+2026-12-04,6,SBD87,8.5% Sanima Debenture 2087,2922,1150.0,1150.0,45.0,4.07
+2026-12-04,5,NBLD85,Nabil Debenture 2085,8027,1085.0,1085.0,44.8,4.31
+2026-12-04,4,NBBD2085,10.25% NBBL Debenture 2085,2854,1150.0,1150.0,47.5,4.31
+2026-12-04,3,C30MF,Citizens Super 30 Mutual Fund,9191,9.6,9.6,0.45,4.92
+2026-12-04,2,LSH12,LS Horizon 12,9350,9.5,9.5,0.5,5.56
+2026-12-04,1,SIPD,Shikhar power Development Limited,9329,538.9,538.9,28.9,5.67
 2026-12-03,20,MMKJL,Mathillo Mailun Khola Jalvidhyut Limited,9217,401.0,401.0,6.0,1.52
 2026-12-03,19,MKCL,Muktinath Krishi Company Limited,9230,635.0,635.0,10.0,1.6
 2026-12-03,18,MLBBL,Mithila LaghuBitta Bittiya Sanstha Limited,601,913.8,913.8,14.8,1.65

@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,percentage_change,point_change,market_avg_pct_change,relative_strength
+2026-12-04,20,BFC,Best Finance Company Ltd.,227,504.0,504.0,2.65,13.0,1.4,1.25
+2026-12-04,19,SFEF,Sunrise Focused Equity Fund,9154,9.2,9.2,2.79,0.25,1.4,1.39
+2026-12-04,18,NADEP,Nadep Laghubittiya bittya Sanstha Ltd.,2784,607.0,607.0,2.88,17.0,1.4,1.48
+2026-12-04,17,CBLD88,Civil Bank Debenture 2088,8043,1240.7,1240.7,2.88,34.7,1.4,1.48
+2026-12-04,16,SBID89,9% Nepal SBI Bank Rinpatra 2089,9211,1205.0,1205.0,2.9,34.0,1.4,1.5
+2026-12-04,15,DLBS,Dhaulagiri Laghubitta Bittiya Sanstha Limited,8123,990.0,990.0,2.91,28.0,1.4,1.51
+2026-12-04,14,HLICF,HLI Large Cap Fund,9290,8.75,8.75,2.94,0.25,1.4,1.54
+2026-12-04,13,MLBLD89,11% Mahalaxmi Debenture 2089,9195,1358.5,1358.5,2.99,39.5,1.4,1.59
+2026-12-04,12,PBLD86,10.25% Prabhu Bank  Debenture 2086,2875,1145.1,1145.1,3.0,33.3,1.4,1.6
+2026-12-04,11,BOKD86KA,"BOK Debenture 2086 ""KA""",9136,1160.8,1160.8,3.0,33.8,1.4,1.6
+2026-12-04,10,PURE,Pure Energy Limited,9258,690.0,690.0,3.76,25.0,1.4,2.36
+2026-12-04,9,BENH,Beni Hydropower Project Limited,9356,746.0,746.0,3.76,27.0,1.4,2.36
+2026-12-04,8,RSY2,Reliable Samriddhi Yojana -2,9351,9.47,9.47,3.95,0.36,1.4,2.55
+2026-12-04,7,SNORL,Snow Rivers Limited,9344,676.1,676.1,4.0,26.0,1.4,2.6
+2026-12-04,6,SBD87,8.5% Sanima Debenture 2087,2922,1150.0,1150.0,4.07,45.0,1.4,2.67
+2026-12-04,5,NBLD85,Nabil Debenture 2085,8027,1085.0,1085.0,4.31,44.8,1.4,2.91
+2026-12-04,4,NBBD2085,10.25% NBBL Debenture 2085,2854,1150.0,1150.0,4.31,47.5,1.4,2.91
+2026-12-04,3,C30MF,Citizens Super 30 Mutual Fund,9191,9.6,9.6,4.92,0.45,1.4,3.52
+2026-12-04,2,LSH12,LS Horizon 12,9350,9.5,9.5,5.56,0.5,1.4,4.16
+2026-12-04,1,SIPD,Shikhar power Development Limited,9329,538.9,538.9,5.67,28.9,1.4,4.27
 2026-12-03,20,MMKJL,Mathillo Mailun Khola Jalvidhyut Limited,9217,401.0,401.0,1.52,6.0,1.03,0.49
 2026-12-03,19,MKCL,Muktinath Krishi Company Limited,9230,635.0,635.0,1.6,10.0,1.03,0.57
 2026-12-03,18,MLBBL,Mithila LaghuBitta Bittiya Sanstha Limited,601,913.8,913.8,1.65,14.8,1.03,0.62

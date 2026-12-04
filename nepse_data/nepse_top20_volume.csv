@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-12-04,20,MBL,Machhapuchhre Bank Limited,140,277.8,127869
+2026-12-04,19,PRVU,Prabhu  Bank Limited,255,189.3,130337
+2026-12-04,18,API,Api Power Company Ltd.,697,317.8,138550
+2026-12-04,17,HDHPC,Himal Dolakha Hydropower Company Limited,2880,205.7,140922
+2026-12-04,16,SANIMA,Sanima Bank Limited,171,409.0,143724
+2026-12-04,15,HBL,Himalayan Bank Limited,134,206.9,158338
+2026-12-04,14,CZBIL,Citizens Bank International Limited,348,225.0,167675
+2026-12-04,13,AKJCL,Ankhu Khola Jalvidhyut Company Ltd,2788,314.0,167974
+2026-12-04,12,NMB,NMB Bank Limited,238,281.0,189175
+2026-12-04,11,PCBL,Prime Commercial Bank Ltd.,357,285.0,215349
+2026-12-04,10,PHCL,Peoples Hydropower Company Limited,8133,379.3,227598
+2026-12-04,9,GVL,Green Ventures Limited,8045,543.0,243661
+2026-12-04,8,GHL,Ghalemdi Hydro Limited,2806,315.8,260034
+2026-12-04,7,LSL,Laxmi Sunrise Bank Limited,141,277.8,304844
+2026-12-04,6,NBL,Nepal Bank Limited,517,317.9,389908
+2026-12-04,5,KBL,Kumari Bank Limited,142,235.0,393314
+2026-12-04,4,ADBL,Agricultural Development Bank Limited,397,362.8,438069
+2026-12-04,3,HATHY,Hathway Investment Nepal Limited,9213,416.8,443471
+2026-12-04,2,NIMB,Nepal Investment Mega Bank Limited,132,214.5,486419
+2026-12-04,1,GBIME,Global IME Bank Limited,341,284.7,718264
 2026-12-03,20,NMB,NMB Bank Limited,238,279.0,125079
 2026-12-03,19,SGHC,Swet-Ganga Hydropower & Construction Limited ,8100,363.0,125676
 2026-12-03,18,UPCL,UNIVERSAL POWER COMPANY LTD,2810,332.0,126792

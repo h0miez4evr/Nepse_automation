@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,total_trades
+2026-12-04,20,NIFRA,Nepal Infrastructure Bank Limited,2919,242.7,379
+2026-12-04,19,SOHL,Solu Hydropower Limited,9311,617.2,381
+2026-12-04,18,API,Api Power Company Ltd.,697,317.8,389
+2026-12-04,17,GVL,Green Ventures Limited,8045,543.0,404
+2026-12-04,16,BHL,Balephi Hydropower Limited,8055,216.5,409
+2026-12-04,15,AKJCL,Ankhu Khola Jalvidhyut Company Ltd,2788,314.0,462
+2026-12-04,14,HRL,Himalayan Reinsurance Limited,9234,461.6,466
+2026-12-04,13,SGHL,Sanigad Hydro Limited,9345,464.5,480
+2026-12-04,12,KBL,Kumari Bank Limited,142,235.0,498
+2026-12-04,11,PHCL,Peoples Hydropower Company Limited,8133,379.3,502
+2026-12-04,10,NBL,Nepal Bank Limited,517,317.9,503
+2026-12-04,9,RSML,Reliance Spinning Mills Limited,9306,2837.0,549
+2026-12-04,8,ADBL,Agricultural Development Bank Limited,397,362.8,583
+2026-12-04,7,HDL,Himalayan Distillery Limited,235,1325.0,622
+2026-12-04,6,HBL,Himalayan Bank Limited,134,206.9,654
+2026-12-04,5,SIPD,Shikhar power Development Limited,9329,538.9,668
+2026-12-04,4,NIMB,Nepal Investment Mega Bank Limited,132,214.5,717
+2026-12-04,3,BENH,Beni Hydropower Project Limited,9356,746.0,749
+2026-12-04,2,HATHY,Hathway Investment Nepal Limited,9213,416.8,802
+2026-12-04,1,GBIME,Global IME Bank Limited,341,284.7,1108
 2026-12-03,20,BHL,Balephi Hydropower Limited,8055,217.3,329
 2026-12-03,19,AKJCL,Ankhu Khola Jalvidhyut Company Ltd,2788,318.0,340
 2026-12-03,18,LSL,Laxmi Sunrise Bank Limited,141,279.0,350
