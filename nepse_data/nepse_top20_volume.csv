@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-12-07,20,NIBLGF,NIBL Growth Fund,9138,9.01,110600
+2026-12-07,19,API,Api Power Company Ltd.,697,315.5,111821
+2026-12-07,18,CZBIL,Citizens Bank International Limited,348,221.8,115850
+2026-12-07,17,GHL,Ghalemdi Hydro Limited,2806,310.2,119099
+2026-12-07,16,PRVU,Prabhu  Bank Limited,255,187.5,123547
+2026-12-07,15,RIDI,Ridi Power Company Limited,610,320.9,125725
+2026-12-07,14,BHL,Balephi Hydropower Limited,8055,213.8,129444
+2026-12-07,13,PCBL,Prime Commercial Bank Ltd.,357,281.2,136328
+2026-12-07,12,NMB,NMB Bank Limited,238,279.0,143966
+2026-12-07,11,NBL,Nepal Bank Limited,517,314.8,164637
+2026-12-07,10,HDL,Himalayan Distillery Limited,235,1315.0,176774
+2026-12-07,9,NIMB,Nepal Investment Mega Bank Limited,132,210.5,189645
+2026-12-07,8,ADBL,Agricultural Development Bank Limited,397,358.0,197409
+2026-12-07,7,LSL,Laxmi Sunrise Bank Limited,141,275.1,213665
+2026-12-07,6,KBL,Kumari Bank Limited,142,235.0,279850
+2026-12-07,5,PHCL,Peoples Hydropower Company Limited,8133,381.9,323807
+2026-12-07,4,MKCL,Muktinath Krishi Company Limited,9230,535.5,344862
+2026-12-07,3,MMF1,Mega Mutual Fund -1,8023,9.0,402240
+2026-12-07,2,GBIME,Global IME Bank Limited,341,281.5,423491
+2026-12-07,1,PSF,Prabhu Select Fund,4947,11.72,1300300
 2026-12-04,20,MBL,Machhapuchhre Bank Limited,140,277.8,127869
 2026-12-04,19,PRVU,Prabhu  Bank Limited,255,189.3,130337
 2026-12-04,18,API,Api Power Company Ltd.,697,317.8,138550

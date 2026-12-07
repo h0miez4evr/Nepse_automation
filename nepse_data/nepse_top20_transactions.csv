@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,total_trades
+2026-12-07,20,NBL,Nepal Bank Limited,517,314.8,389
+2026-12-07,19,BHL,Balephi Hydropower Limited,8055,213.8,394
+2026-12-07,18,NABIL,Nabil Bank Limited,131,549.9,403
+2026-12-07,17,KAHL,Kalanga Hydro Limited,9346,399.9,403
+2026-12-07,16,NIMB,Nepal Investment Mega Bank Limited,132,210.5,407
+2026-12-07,15,KBL,Kumari Bank Limited,142,235.0,429
+2026-12-07,14,HBL,Himalayan Bank Limited,134,205.0,445
+2026-12-07,13,BENH,Beni Hydropower Project Limited,9356,719.0,462
+2026-12-07,12,SOHL,Solu Hydropower Limited,9311,618.7,479
+2026-12-07,11,SYPNL,SY Panel Nepal Limited,9303,1064.0,482
+2026-12-07,10,SIPD,Shikhar power Development Limited,9329,534.5,497
+2026-12-07,9,NICA,NIC Asia Bank Ltd.,139,247.5,523
+2026-12-07,8,SGHL,Sanigad Hydro Limited,9345,458.1,538
+2026-12-07,7,HRL,Himalayan Reinsurance Limited,9234,454.0,561
+2026-12-07,6,RSML,Reliance Spinning Mills Limited,9306,2756.0,598
+2026-12-07,5,PHCL,Peoples Hydropower Company Limited,8133,381.9,612
+2026-12-07,4,GBIME,Global IME Bank Limited,341,281.5,724
+2026-12-07,3,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,164,991.0,729
+2026-12-07,2,MKCL,Muktinath Krishi Company Limited,9230,535.5,1223
+2026-12-07,1,HDL,Himalayan Distillery Limited,235,1315.0,1864
 2026-12-04,20,NIFRA,Nepal Infrastructure Bank Limited,2919,242.7,379
 2026-12-04,19,SOHL,Solu Hydropower Limited,9311,617.2,381
 2026-12-04,18,API,Api Power Company Ltd.,697,317.8,389

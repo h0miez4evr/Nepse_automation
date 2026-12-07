@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,percentage_change,point_change,market_avg_pct_change,relative_strength
+2026-12-07,20,VLBS,Vijaya laghubitta Bittiya Sanstha Ltd.,687,597.0,597.0,2.58,15.0,1.44,1.14
+2026-12-07,19,SMB,Support Microfinance Bittiya Sanstha Ltd.,2771,1765.0,1765.0,2.62,45.0,1.44,1.18
+2026-12-07,18,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,2829,1350.0,1350.0,2.66,35.0,1.44,1.22
+2026-12-07,17,LLBS,Laxmi Laghubitta Bittiya Sanstha Ltd.,618,805.0,805.0,2.68,21.0,1.44,1.24
+2026-12-07,16,NESDO,NESDO Sambridha Laghubitta Bittiya Sanstha Limited,8041,1219.0,1219.0,2.78,33.0,1.44,1.34
+2026-12-07,15,LBLD88,8.5% Laxmi Bank Debenture 2088,5984,1147.7,1147.7,2.93,32.7,1.44,1.49
+2026-12-07,14,SMPDA,Sampada Laghubitta Bittiya Sanstha Limited,2896,691.0,691.0,3.13,21.0,1.44,1.69
+2026-12-07,13,NMLBBL,Nerude Mirmire Laghubitta Bittiya Sanstha Limited,396,470.0,470.0,3.32,15.1,1.44,1.88
+2026-12-07,12,MLBBL,Mithila LaghuBitta Bittiya Sanstha Limited,601,933.0,933.0,3.44,31.0,1.44,2.0
+2026-12-07,11,MLBSL,Mahila Lagubitta Bittiya Sanstha Limited ,2925,1027.9,1027.9,3.62,35.9,1.44,2.18
+2026-12-07,10,SWASTIK,Swastik Laghubitta Bittiya Sanstha Limited,9295,1370.0,1370.0,3.79,50.0,1.44,2.35
+2026-12-07,9,ACLBSL,Aarambha Chautari Laghubitta Bittiya Sanstha Limited,2790,734.0,734.0,3.97,28.0,1.44,2.53
+2026-12-07,8,NMBMF,NMB  Microfinance Bittiya Sanstha Ltd.,704,597.0,597.0,4.01,23.0,1.44,2.57
+2026-12-07,7,ALBSL,Asha Laghubitta Bittiya Sanstha Ltd,2807,1065.0,1065.0,4.11,42.0,1.44,2.67
+2026-12-07,6,SLBSL,Samudayik Laghubitta Bittiya Sanstha Limited,2804,774.2,774.2,5.33,39.2,1.44,3.89
+2026-12-07,5,SHLB,Shrijanshil Laghubitta Bittiya Sanstha Limited,8132,1239.9,1239.9,5.97,69.8,1.44,4.53
+2026-12-07,4,CYCL,CYC Nepal Laghubitta Bittiya Sanstha Limited,8065,1095.0,1095.0,6.62,68.0,1.44,5.18
+2026-12-07,3,USLB,Unnati Sahakarya Laghubitta Bittiya Sanstha Limited,2774,865.0,865.0,7.87,63.1,1.44,6.43
+2026-12-07,2,AVYAN,Aviyan Laghubitta Bittiya Sanstha Limited,8117,999.0,999.0,8.0,74.0,1.44,6.56
+2026-12-07,1,NIMBD90,10% NIMB Debenture 2090,9243,1450.0,1450.0,11.54,150.0,1.44,10.1
 2026-12-04,20,BFC,Best Finance Company Ltd.,227,504.0,504.0,2.65,13.0,1.4,1.25
 2026-12-04,19,SFEF,Sunrise Focused Equity Fund,9154,9.2,9.2,2.79,0.25,1.4,1.39
 2026-12-04,18,NADEP,Nadep Laghubittiya bittya Sanstha Ltd.,2784,607.0,607.0,2.88,17.0,1.4,1.48
