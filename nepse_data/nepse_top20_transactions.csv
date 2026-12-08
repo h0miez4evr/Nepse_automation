@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,total_trades
+2026-12-08,20,KBL,Kumari Bank Limited,142,235.9,368
+2026-12-08,19,SIPD,Shikhar power Development Limited,9329,529.9,388
+2026-12-08,18,API,Api Power Company Ltd.,697,314.2,388
+2026-12-08,17,NIMB,Nepal Investment Mega Bank Limited,132,210.3,399
+2026-12-08,16,MBJC,Madhya Bhotekoshi Jalavidyut Company Limited,8031,337.1,411
+2026-12-08,15,SOPL,Sopan Pharmaceuticals Limited,9336,505.0,418
+2026-12-08,14,GHL,Ghalemdi Hydro Limited,2806,319.0,424
+2026-12-08,13,ADBL,Agricultural Development Bank Limited,397,364.9,447
+2026-12-08,12,HBL,Himalayan Bank Limited,134,205.8,495
+2026-12-08,11,GBIME,Global IME Bank Limited,341,283.1,525
+2026-12-08,10,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,164,881.0,531
+2026-12-08,9,PHCL,Peoples Hydropower Company Limited,8133,383.5,540
+2026-12-08,8,SOHL,Solu Hydropower Limited,9311,622.0,578
+2026-12-08,7,BENH,Beni Hydropower Project Limited,9356,717.9,671
+2026-12-08,6,SGHL,Sanigad Hydro Limited,9345,458.0,683
+2026-12-08,5,MKCL,Muktinath Krishi Company Limited,9230,560.5,780
+2026-12-08,4,SYPNL,SY Panel Nepal Limited,9303,1114.0,794
+2026-12-08,3,HDL,Himalayan Distillery Limited,235,1317.0,835
+2026-12-08,2,HRL,Himalayan Reinsurance Limited,9234,443.5,1039
+2026-12-08,1,GVL,Green Ventures Limited,8045,548.0,1690
 2026-12-07,20,NBL,Nepal Bank Limited,517,314.8,389
 2026-12-07,19,BHL,Balephi Hydropower Limited,8055,213.8,394
 2026-12-07,18,NABIL,Nabil Bank Limited,131,549.9,403

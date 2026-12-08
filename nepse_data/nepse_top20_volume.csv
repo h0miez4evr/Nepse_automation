@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-12-08,20,PRVU,Prabhu  Bank Limited,255,188.5,108435
+2026-12-08,19,API,Api Power Company Ltd.,697,314.2,111393
+2026-12-08,18,LEC,Liberty Energy Company Limited,2903,224.9,112823
+2026-12-08,17,ICFCPO,ICFC Finance Limited Promotor Share,400,313.0,113759
+2026-12-08,16,PCBL,Prime Commercial Bank Ltd.,357,284.0,117184
+2026-12-08,15,NBL,Nepal Bank Limited,517,314.0,121927
+2026-12-08,14,NMB,NMB Bank Limited,238,280.0,133271
+2026-12-08,13,HRL,Himalayan Reinsurance Limited,9234,443.5,146927
+2026-12-08,12,ADBL,Agricultural Development Bank Limited,397,364.9,160038
+2026-12-08,11,NIMB,Nepal Investment Mega Bank Limited,132,210.3,166505
+2026-12-08,10,MKCL,Muktinath Krishi Company Limited,9230,560.5,166926
+2026-12-08,9,MMF1,Mega Mutual Fund -1,8023,9.4,172554
+2026-12-08,8,KBL,Kumari Bank Limited,142,235.9,195277
+2026-12-08,7,PHCL,Peoples Hydropower Company Limited,8133,383.5,203985
+2026-12-08,6,GBIME,Global IME Bank Limited,341,283.1,267462
+2026-12-08,5,GHL,Ghalemdi Hydro Limited,2806,319.0,275709
+2026-12-08,4,LSL,Laxmi Sunrise Bank Limited,141,275.0,447908
+2026-12-08,3,PSF,Prabhu Select Fund,4947,11.67,474165
+2026-12-08,2,GVL,Green Ventures Limited,8045,548.0,694913
+2026-12-08,1,PRSF,Prabhu Smart Fund,9174,12.85,2951200
 2026-12-07,20,NIBLGF,NIBL Growth Fund,9138,9.01,110600
 2026-12-07,19,API,Api Power Company Ltd.,697,315.5,111821
 2026-12-07,18,CZBIL,Citizens Bank International Limited,348,221.8,115850

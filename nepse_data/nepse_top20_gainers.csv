@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,point_change,percentage_change
+2026-12-08,20,SAIL,Shreenagar Agritech Industries Limited,9301,825.7,825.7,15.7,1.94
+2026-12-08,19,MEPDL,Mount Everest Power Development Limited,9352,567.5,567.5,11.4,2.05
+2026-12-08,18,KEF,Kumari Equity Fund,2933,9.82,9.82,0.22,2.29
+2026-12-08,17,SJCL,SANJEN JALAVIDHYUT COMPANY LIMITED,2842,243.6,243.6,5.5,2.31
+2026-12-08,16,DHPL,Dibyashwori Hydropower Ltd.,2754,265.0,265.0,6.0,2.32
+2026-12-08,15,SFMF,Sunrise First Mutual Fund,2877,10.1,10.1,0.25,2.54
+2026-12-08,14,NICFC,NIC Asia Flexi CAP Fund,8073,9.2,9.2,0.23,2.56
+2026-12-08,13,MNMF2,Muktinath Mutual Fund 2,9358,9.19,9.19,0.23,2.57
+2026-12-08,12,SKHEL,Suryakunda Hydro Electric Limited,9325,689.9,689.9,18.3,2.72
+2026-12-08,11,RBBF40,RBB Focus 40,9302,9.4,9.4,0.25,2.73
+2026-12-08,10,GHL,Ghalemdi Hydro Limited,2806,319.0,319.0,8.8,2.84
+2026-12-08,9,RBCL,Rastriya Beema Company Limited,177,14090.0,14090.0,390.0,2.85
+2026-12-08,8,SNORL,Snow Rivers Limited,9344,679.0,679.0,18.9,2.86
+2026-12-08,7,NSY,Nepal Life Samriddhi Lagani Yojana,9312,9.29,9.29,0.26,2.88
+2026-12-08,6,KSBBLD87,9% Kamana Sewa Bikas Bank Limited Debenture 2087,4948,1174.3,1174.3,34.2,3.0
+2026-12-08,5,GBIMESY2,Global IME Sammunat Yojana -2,9269,9.4,9.4,0.32,3.52
+2026-12-08,4,MMF1,Mega Mutual Fund -1,8023,9.4,9.4,0.4,4.44
+2026-12-08,3,MKCL,Muktinath Krishi Company Limited,9230,560.5,560.5,25.0,4.67
+2026-12-08,2,SYPNL,SY Panel Nepal Limited,9303,1114.0,1114.0,50.0,4.7
+2026-12-08,1,NFS,Nepal Finance Ltd.,194,465.0,465.0,28.9,6.63
 2026-12-07,20,VLBS,Vijaya laghubitta Bittiya Sanstha Ltd.,687,597.0,597.0,15.0,2.58
 2026-12-07,19,SMB,Support Microfinance Bittiya Sanstha Ltd.,2771,1765.0,1765.0,45.0,2.62
 2026-12-07,18,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,2829,1350.0,1350.0,35.0,2.66
