@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,point_change,percentage_change
+2026-12-09,20,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,2829,1344.0,1344.0,32.0,2.44
+2026-12-09,19,PROFL,Progressive Finance Limited,338,356.8,356.8,8.8,2.53
+2026-12-09,18,MANDU,Mandu Hydropower Limited,9212,857.9,857.9,21.9,2.62
+2026-12-09,17,JHAPA,Jhapa Energy Limited,9300,771.0,771.0,21.0,2.8
+2026-12-09,16,NIBLSTF,NIBL Stable Fund,9244,8.69,8.69,0.25,2.96
+2026-12-09,15,SBLD89,10.75% SBL Debenture 2089,8098,1358.0,1358.0,39.0,2.96
+2026-12-09,14,UNHPL,Union Hydropower Limited,2831,379.0,379.0,11.0,2.99
+2026-12-09,13,NICAD85/86,10% NIC Asia Debenture 2085/86,2825,1142.2,1142.2,33.2,2.99
+2026-12-09,12,SAND2085,10% Sanima Bank Limited Debenture,2828,1133.0,1133.0,33.0,3.0
+2026-12-09,11,GUFL,Gurkhas Finance Ltd.,204,515.0,515.0,17.1,3.43
+2026-12-09,10,RLFL,Reliance Finance Ltd.,587,397.8,397.8,13.8,3.59
+2026-12-09,9,EBLEB89,"Everest Bank Limited Energy Bond, 2089",9152,1192.9,1192.9,42.9,3.73
+2026-12-09,8,NSIF2,NMB Sulav Investment Fund - 2,8125,10.5,10.5,0.38,3.75
+2026-12-09,7,NBLD85,Nabil Debenture 2085,8027,1099.0,1099.0,43.9,4.16
+2026-12-09,6,MPFL,Multipurpose Finance Company  Limited,471,559.9,559.9,22.9,4.26
+2026-12-09,5,PFL,Pokhara Finance Ltd.,236,303.0,303.0,13.0,4.48
+2026-12-09,4,NFS,Nepal Finance Ltd.,194,499.1,499.1,34.1,7.33
+2026-12-09,3,ULBSL,Upakar Laghubitta Bittiya Sanstha Limited,8063,2520.0,2520.0,190.0,8.15
+2026-12-09,2,RBCL,Rastriya Beema Company Limited,177,15300.0,15300.0,1210.0,8.59
+2026-12-09,1,SAPIL,Sarvottam Paints Industries Limited,9353,977.4,977.4,127.4,14.99
 2026-12-08,20,SAIL,Shreenagar Agritech Industries Limited,9301,825.7,825.7,15.7,1.94
 2026-12-08,19,MEPDL,Mount Everest Power Development Limited,9352,567.5,567.5,11.4,2.05
 2026-12-08,18,KEF,Kumari Equity Fund,2933,9.82,9.82,0.22,2.29

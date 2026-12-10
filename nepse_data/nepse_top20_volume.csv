@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-12-09,20,NMB,NMB Bank Limited,238,280.5,102939
+2026-12-09,19,PCBL,Prime Commercial Bank Ltd.,357,286.9,109658
+2026-12-09,18,UNHPL,Union Hydropower Limited,2831,379.0,110902
+2026-12-09,17,SIGS3,Siddhartha Investment Growth Scheme 3,9182,10.5,119600
+2026-12-09,16,TAMOR,Sanima Middle Tamor Hydropower Limited,9156,589.2,122130
+2026-12-09,15,PRVU,Prabhu  Bank Limited,255,188.0,125953
+2026-12-09,14,CFCL,Central Finance Co. Ltd.,245,583.9,126213
+2026-12-09,13,SHIVM,SHIVAM CEMENTS LTD,2809,666.9,131230
+2026-12-09,12,HRL,Himalayan Reinsurance Limited,9234,441.0,134104
+2026-12-09,11,API,Api Power Company Ltd.,697,313.6,134810
+2026-12-09,10,PHCL,Peoples Hydropower Company Limited,8133,381.9,136439
+2026-12-09,9,GHL,Ghalemdi Hydro Limited,2806,315.0,137155
+2026-12-09,8,LSL,Laxmi Sunrise Bank Limited,141,278.0,138892
+2026-12-09,7,KBL,Kumari Bank Limited,142,235.8,143603
+2026-12-09,6,NIMB,Nepal Investment Mega Bank Limited,132,210.8,165814
+2026-12-09,5,SHPC,Sanima Mai Hydropower Ltd.,591,573.7,190863
+2026-12-09,4,GVL,Green Ventures Limited,8045,550.0,228738
+2026-12-09,3,GBIME,Global IME Bank Limited,341,283.7,284305
+2026-12-09,2,ADBL,Agricultural Development Bank Limited,397,364.8,381365
+2026-12-09,1,RMF2,RBB Mutual Fund 2,9178,9.44,500300
 2026-12-08,20,PRVU,Prabhu  Bank Limited,255,188.5,108435
 2026-12-08,19,API,Api Power Company Ltd.,697,314.2,111393
 2026-12-08,18,LEC,Liberty Energy Company Limited,2903,224.9,112823
