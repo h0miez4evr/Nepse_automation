@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-12-10,20,SHPC,Sanima Mai Hydropower Ltd.,591,571.8,94452
+2026-12-10,19,PRVU,Prabhu  Bank Limited,255,189.0,97039
+2026-12-10,18,HBL,Himalayan Bank Limited,134,207.6,99668
+2026-12-10,17,HRL,Himalayan Reinsurance Limited,9234,439.1,100901
+2026-12-10,16,NBL,Nepal Bank Limited,517,315.0,109898
+2026-12-10,15,PCBL,Prime Commercial Bank Ltd.,357,283.0,116275
+2026-12-10,14,GHL,Ghalemdi Hydro Limited,2806,314.0,123115
+2026-12-10,13,NMB,NMB Bank Limited,238,281.3,130727
+2026-12-10,12,HATHY,Hathway Investment Nepal Limited,9213,413.0,138496
+2026-12-10,11,SIPD,Shikhar power Development Limited,9329,540.0,138829
+2026-12-10,10,PHCL,Peoples Hydropower Company Limited,8133,380.7,144035
+2026-12-10,9,KBL,Kumari Bank Limited,142,235.5,183295
+2026-12-10,8,GVL,Green Ventures Limited,8045,548.1,215311
+2026-12-10,7,CFCL,Central Finance Co. Ltd.,245,585.0,233606
+2026-12-10,6,AKPL,Arun Kabeli Power Ltd.,2757,248.0,245405
+2026-12-10,5,ADBL,Agricultural Development Bank Limited,397,364.7,313186
+2026-12-10,4,GBIME,Global IME Bank Limited,341,282.4,349947
+2026-12-10,3,LSL,Laxmi Sunrise Bank Limited,141,279.0,375718
+2026-12-10,2,NIMB,Nepal Investment Mega Bank Limited,132,213.1,436967
+2026-12-10,1,HBLPO,Himalayan Bank Ltd. Promoter,564,115.0,751883
 2026-12-09,20,NMB,NMB Bank Limited,238,280.5,102939
 2026-12-09,19,PCBL,Prime Commercial Bank Ltd.,357,286.9,109658
 2026-12-09,18,UNHPL,Union Hydropower Limited,2831,379.0,110902

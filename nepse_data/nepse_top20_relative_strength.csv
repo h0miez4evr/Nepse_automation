@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,percentage_change,point_change,market_avg_pct_change,relative_strength
+2026-12-10,20,LSD92,7% Laxmi Sunrise Debenture 2092,9355,1178.0,1178.0,2.26,26.0,0.97,1.29
+2026-12-10,19,KAHL,Kalanga Hydro Limited,9346,405.0,405.0,2.27,9.0,0.97,1.3
+2026-12-10,18,CSY,Citizens Santulit Yojana,9304,8.9,8.9,2.3,0.2,0.97,1.33
+2026-12-10,17,SANVI,Sanvi Energy Limited,9263,482.0,482.0,2.34,11.0,0.97,1.37
+2026-12-10,16,SIGS2,Siddhartha Investment Growth Scheme - 2,2859,10.1,10.1,2.43,0.24,0.97,1.46
+2026-12-10,15,SBLD2091,7.25% SBL Debenture 2091,9271,1169.9,1169.9,2.52,28.8,0.97,1.55
+2026-12-10,14,SKHEL,Suryakunda Hydro Electric Limited,9325,707.9,707.9,2.59,17.9,0.97,1.62
+2026-12-10,13,C30MF,Citizens Super 30 Mutual Fund,9191,9.4,9.4,2.62,0.24,0.97,1.65
+2026-12-10,12,SBIBD86,10% Nepal SBI Bank Debenture 2086,2890,1165.0,1165.0,2.64,30.0,0.97,1.67
+2026-12-10,11,RBBD2088,7% RBBL Debenture 2088,9264,1150.0,1150.0,2.86,32.0,0.97,1.89
+2026-12-10,10,CIZBD86,10.25% Citizens Bank Debenture 2086,2889,1175.0,1175.0,2.98,34.0,0.97,2.01
+2026-12-10,9,SBID2090,7% Nepal SBI Bank Debenture 2090,9289,1154.6,1154.6,3.0,33.6,0.97,2.03
+2026-12-10,8,RSY2,Reliable Samriddhi Yojana -2,9351,9.3,9.3,3.1,0.28,0.97,2.13
+2026-12-10,7,SIPD,Shikhar power Development Limited,9329,540.0,540.0,3.25,17.0,0.97,2.28
+2026-12-10,6,PBD88,10% Prime Debenture 2088,8097,1298.0,1298.0,3.43,43.0,0.97,2.46
+2026-12-10,5,ECL,Everest Colour Limited,9347,972.5,972.5,4.8,44.5,0.97,3.83
+2026-12-10,4,ULBSL,Upakar Laghubitta Bittiya Sanstha Limited,8063,2646.0,2646.0,5.0,126.0,0.97,4.03
+2026-12-10,3,HIMSTAR,Him Star Urja Company Limited,9270,605.0,605.0,5.05,29.1,0.97,4.08
+2026-12-10,2,SEF2,Siddhartha Equity Fund 2,9348,10.3,10.3,5.42,0.53,0.97,4.45
+2026-12-10,1,SNORL,Snow Rivers Limited,9344,727.0,727.0,5.98,41.0,0.97,5.01
 2026-12-09,20,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,2829,1344.0,1344.0,2.44,32.0,1.18,1.26
 2026-12-09,19,PROFL,Progressive Finance Limited,338,356.8,356.8,2.53,8.8,1.18,1.35
 2026-12-09,18,MANDU,Mandu Hydropower Limited,9212,857.9,857.9,2.62,21.9,1.18,1.44
