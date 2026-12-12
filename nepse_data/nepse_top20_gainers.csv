@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,point_change,percentage_change
+2026-12-11,20,SFEF,Sunrise Focused Equity Fund,9154,9.3,9.3,0.18,1.97
+2026-12-11,19,GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,2826,1331.0,1331.0,25.9,1.98
+2026-12-11,18,MLBSL,Mahila Lagubitta Bittiya Sanstha Limited ,2925,1000.0,1000.0,20.0,2.04
+2026-12-11,17,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,2768,1190.0,1190.0,24.8,2.13
+2026-12-11,16,MHCL,Molung Hydropower Company Limited,9158,281.0,281.0,6.0,2.18
+2026-12-11,15,HATHY,Hathway Investment Nepal Limited,9213,422.5,422.5,9.5,2.3
+2026-12-11,14,HBLD86,"Himalayan Bank Limited Bond, 2086",9137,1180.0,1180.0,28.0,2.43
+2026-12-11,13,BNL,Bottlers Nepal (Balaju) Limited,195,14350.0,14350.0,350.0,2.5
+2026-12-11,12,PBD93,"6.25% Prime Bank Debenture, 2093",9354,1160.0,1160.0,32.0,2.84
+2026-12-11,11,BHCL,Bikash Hydropower Company Limited,9267,558.6,558.6,15.6,2.87
+2026-12-11,10,KBLD86,10.25% KBL Debenture 2086,2885,1200.0,1200.0,34.0,2.92
+2026-12-11,9,BENH,Beni Hydropower Project Limited,9356,700.2,700.2,20.0,2.94
+2026-12-11,8,NBLD87,8.5% Nepal Bank Debenture 2087,4959,1145.0,1145.0,32.7,2.94
+2026-12-11,7,LBBLD89,11% L.B.B.L. Debenture 2089,9197,1339.0,1339.0,39.0,3.0
+2026-12-11,6,CORBL,Corporate Development Bank Limited,450,614.0,614.0,19.0,3.19
+2026-12-11,5,BUNGAL,Bungal Hydro Limited,9296,468.9,468.9,14.9,3.28
+2026-12-11,4,BNT,Bottlers Nepal (Terai) Limited,213,12620.0,12620.0,420.0,3.44
+2026-12-11,3,SBCF,Sunrise Bluechip Fund,2937,9.4,9.4,0.38,4.21
+2026-12-11,2,EBLD91,Everest Bank Limited Debenture 2091,9255,1250.0,1250.0,73.0,6.2
+2026-12-11,1,MABEL,Mabilung Energy Limited,9287,474.9,474.9,30.8,6.94
 2026-12-10,20,LSD92,7% Laxmi Sunrise Debenture 2092,9355,1178.0,1178.0,26.0,2.26
 2026-12-10,19,KAHL,Kalanga Hydro Limited,9346,405.0,405.0,9.0,2.27
 2026-12-10,18,CSY,Citizens Santulit Yojana,9304,8.9,8.9,0.2,2.3

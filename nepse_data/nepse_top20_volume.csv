@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-12-11,20,NMB,NMB Bank Limited,238,280.0,101279
+2026-12-11,19,AKJCL,Ankhu Khola Jalvidhyut Company Ltd,2788,312.0,106036
+2026-12-11,18,NIMB,Nepal Investment Mega Bank Limited,132,211.0,107178
+2026-12-11,17,SANIMA,Sanima Bank Limited,171,405.9,112154
+2026-12-11,16,CZBIL,Citizens Bank International Limited,348,224.0,113625
+2026-12-11,15,CFCL,Central Finance Co. Ltd.,245,572.1,128785
+2026-12-11,14,RIDI,Ridi Power Company Limited,610,318.0,137487
+2026-12-11,13,SHPC,Sanima Mai Hydropower Ltd.,591,567.9,145797
+2026-12-11,12,RBBD89,6% RBBL Debenture 2089,9359,1130.0,147306
+2026-12-11,11,RFPL,River Falls Power Limited,8066,386.0,147875
+2026-12-11,10,NIBLGF,NIBL Growth Fund,9138,9.05,150000
+2026-12-11,9,PHCL,Peoples Hydropower Company Limited,8133,377.0,152006
+2026-12-11,8,GVL,Green Ventures Limited,8045,544.9,160352
+2026-12-11,7,PRVU,Prabhu  Bank Limited,255,187.2,163708
+2026-12-11,6,NBL,Nepal Bank Limited,517,314.6,194366
+2026-12-11,5,LSL,Laxmi Sunrise Bank Limited,141,276.0,194718
+2026-12-11,4,GBIME,Global IME Bank Limited,341,282.0,197860
+2026-12-11,3,ADBL,Agricultural Development Bank Limited,397,360.1,213713
+2026-12-11,2,KBL,Kumari Bank Limited,142,234.1,240806
+2026-12-11,1,HATHY,Hathway Investment Nepal Limited,9213,422.5,534997
 2026-12-10,20,SHPC,Sanima Mai Hydropower Ltd.,591,571.8,94452
 2026-12-10,19,PRVU,Prabhu  Bank Limited,255,189.0,97039
 2026-12-10,18,HBL,Himalayan Bank Limited,134,207.6,99668
