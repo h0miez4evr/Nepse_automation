@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,point_change,percentage_change
+2026-12-15,20,NWCL,Nepal Warehousing Company Limited ,9233,371.0,,6.0,1.64
+2026-12-15,19,KSY,Kumari Sabal Yojana,9241,9.2,,0.15,1.66
+2026-12-15,18,GMLI,Guardian Micro Life Insurance Limited ,9246,798.0,,13.0,1.66
+2026-12-15,17,NABBC,Narayani Development Bank Limited,172,559.4,,9.4,1.71
+2026-12-15,16,SMB,Support Microfinance Bittiya Sanstha Ltd.,2771,1760.0,,30.0,1.73
+2026-12-15,15,MBLD87,8.5% Machhapuchchhre Debenture 2087,7985,1150.0,,20.0,1.77
+2026-12-15,14,SLCF,Sanima Large Cap Fund,2923,9.41,,0.17,1.84
+2026-12-15,13,SBID89,9% Nepal SBI Bank Rinpatra 2089,9211,1225.0,,25.0,2.08
+2026-12-15,12,NBF2,NABIL BALANCED FUND-2,2835,9.2,,0.2,2.22
+2026-12-15,11,NICEF,NIC ASIA Equity Opportunity Fund,9357,9.1,,0.2,2.25
+2026-12-15,10,TVCL,Trishuli Jal Vidhyut Company Limited ,9218,252.0,,5.6,2.27
+2026-12-15,9,NBLD85,Nabil Debenture 2085,8027,1120.0,,25.0,2.28
+2026-12-15,8,JSLBB,Janautthan Samudayic Laghubitta Bittya Sanstha Limited,695,790.0,,18.9,2.45
+2026-12-15,7,MBLEF,MBL Equity Fund,9257,9.75,,0.25,2.63
+2026-12-15,6,SWASTIK,Swastik Laghubitta Bittiya Sanstha Limited,9295,1357.9,,37.9,2.87
+2026-12-15,5,LBBLD89,11% L.B.B.L. Debenture 2089,9197,1342.7,,37.6,2.88
+2026-12-15,4,NBLD82,10% Nabil Debenture 2082,2892,1059.9,,29.9,2.9
+2026-12-15,3,LSH12,LS Horizon 12,9350,9.69,,0.28,2.98
+2026-12-15,2,ULHC,Upper Lohore Khola Hydropower Company Limited,9208,318.0,,9.2,2.98
+2026-12-15,1,SGHC,Swet-Ganga Hydropower & Construction Limited ,8100,364.0,,13.3,3.79
 2026-12-11,20,SFEF,Sunrise Focused Equity Fund,9154,9.3,9.3,0.18,1.97
 2026-12-11,19,GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,2826,1331.0,1331.0,25.9,1.98
 2026-12-11,18,MLBSL,Mahila Lagubitta Bittiya Sanstha Limited ,2925,1000.0,1000.0,20.0,2.04

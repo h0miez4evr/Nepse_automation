@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-12-15,20,API,Api Power Company Ltd.,697,310.6,47610
+2026-12-15,19,NGPL,Ngadi Group Power Ltd.,2743,386.3,49255
+2026-12-15,18,UPCL,UNIVERSAL POWER COMPANY LTD,2810,320.0,53112
+2026-12-15,17,GVL,Green Ventures Limited,8045,448.2,53184
+2026-12-15,16,LSL,Laxmi Sunrise Bank Limited,141,274.1,57199
+2026-12-15,15,KBL,Kumari Bank Limited,142,232.1,64606
+2026-12-15,14,CFCL,Central Finance Co. Ltd.,245,560.0,64631
+2026-12-15,13,GBIME,Global IME Bank Limited,341,282.0,66669
+2026-12-15,12,SEF,Siddhartha Equity Fund,2770,10.1,70120
+2026-12-15,11,NMB,NMB Bank Limited,238,278.1,73426
+2026-12-15,10,GHL,Ghalemdi Hydro Limited,2806,310.6,77540
+2026-12-15,9,SHL,Soaltee Hotel Limited,147,559.0,79020
+2026-12-15,8,SBL,Siddhartha Bank Limited,145,433.3,94862
+2026-12-15,7,SHIVM,SHIVAM CEMENTS LTD,2809,660.0,94992
+2026-12-15,6,PCBL,Prime Commercial Bank Ltd.,357,275.0,98662
+2026-12-15,5,SHPC,Sanima Mai Hydropower Ltd.,591,569.0,101346
+2026-12-15,4,PHCL,Peoples Hydropower Company Limited,8133,378.0,114732
+2026-12-15,3,NIMB,Nepal Investment Mega Bank Limited,132,212.2,124390
+2026-12-15,2,SGHC,Swet-Ganga Hydropower & Construction Limited ,8100,364.0,127438
+2026-12-15,1,TAMOR,Sanima Middle Tamor Hydropower Limited,9156,607.5,130580
 2026-12-11,20,NMB,NMB Bank Limited,238,280.0,101279
 2026-12-11,19,AKJCL,Ankhu Khola Jalvidhyut Company Ltd,2788,312.0,106036
 2026-12-11,18,NIMB,Nepal Investment Mega Bank Limited,132,211.0,107178
