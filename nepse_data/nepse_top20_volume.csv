@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,shares_traded
+2026-12-16,20,BNHC,Buddha Bhumi Nepal Hydropower Company Limited,8032,261.7,99139
+2026-12-16,19,RIDI,Ridi Power Company Limited,610,314.0,104729
+2026-12-16,18,SHPC,Sanima Mai Hydropower Ltd.,591,513.4,105781
+2026-12-16,17,MAKAR,Makar Jitumaya Suri Hydropower Limited,9166,457.0,109268
+2026-12-16,16,NBL,Nepal Bank Limited,517,314.5,110868
+2026-12-16,15,NGPL,Ngadi Group Power Ltd.,2743,394.0,119533
+2026-12-16,14,PRVU,Prabhu  Bank Limited,255,188.9,122791
+2026-12-16,13,PRSF,Prabhu Smart Fund,9174,12.8,125100
+2026-12-16,12,CFCL,Central Finance Co. Ltd.,245,510.5,135874
+2026-12-16,11,PHCL,Peoples Hydropower Company Limited,8133,376.6,150401
+2026-12-16,10,NMB,NMB Bank Limited,238,283.0,153394
+2026-12-16,9,HBL,Himalayan Bank Limited,134,206.9,157130
+2026-12-16,8,ADBL,Agricultural Development Bank Limited,397,359.0,198124
+2026-12-16,7,GBIME,Global IME Bank Limited,341,283.0,235927
+2026-12-16,6,BHCL,Bikash Hydropower Company Limited,9267,585.0,238789
+2026-12-16,5,LSL,Laxmi Sunrise Bank Limited,141,279.7,255594
+2026-12-16,4,GHL,Ghalemdi Hydro Limited,2806,306.0,256730
+2026-12-16,3,KBL,Kumari Bank Limited,142,234.2,301986
+2026-12-16,2,PCBL,Prime Commercial Bank Ltd.,357,273.0,331200
+2026-12-16,1,NIMB,Nepal Investment Mega Bank Limited,132,217.7,971584
 2026-12-15,20,API,Api Power Company Ltd.,697,311.5,103731
 2026-12-15,19,AKJCL,Ankhu Khola Jalvidhyut Company Ltd,2788,310.0,106447
 2026-12-15,18,LSL,Laxmi Sunrise Bank Limited,141,276.5,117875
