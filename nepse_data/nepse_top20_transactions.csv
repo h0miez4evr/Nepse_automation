@@ -1,24 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,total_trades
-2026-12-15,20,UPCL,UNIVERSAL POWER COMPANY LTD,2810,320.0,161
-2026-12-15,19,GHL,Ghalemdi Hydro Limited,2806,310.6,163
-2026-12-15,18,HBL,Himalayan Bank Limited,134,203.0,165
-2026-12-15,17,API,Api Power Company Ltd.,697,310.6,170
-2026-12-15,16,PCBL,Prime Commercial Bank Ltd.,357,275.0,183
-2026-12-15,15,KAHL,Kalanga Hydro Limited,9346,390.2,192
-2026-12-15,14,NIMB,Nepal Investment Mega Bank Limited,132,212.2,192
-2026-12-15,13,SOPL,Sopan Pharmaceuticals Limited,9336,494.2,195
-2026-12-15,12,SHIVM,SHIVAM CEMENTS LTD,2809,660.0,204
-2026-12-15,11,SHPC,Sanima Mai Hydropower Ltd.,591,569.0,221
-2026-12-15,10,HDL,Himalayan Distillery Limited,235,1294.0,224
-2026-12-15,9,GBIME,Global IME Bank Limited,341,282.0,225
-2026-12-15,8,SOHL,Solu Hydropower Limited,9311,596.4,252
-2026-12-15,7,SHL,Soaltee Hotel Limited,147,559.0,254
-2026-12-15,6,SGHL,Sanigad Hydro Limited,9345,444.2,255
-2026-12-15,5,GVL,Green Ventures Limited,8045,448.2,261
-2026-12-15,4,SGHC,Swet-Ganga Hydropower & Construction Limited ,8100,364.0,308
-2026-12-15,3,PHCL,Peoples Hydropower Company Limited,8133,378.0,317
-2026-12-15,2,HRL,Himalayan Reinsurance Limited,9234,417.0,365
-2026-12-15,1,TAMOR,Sanima Middle Tamor Hydropower Limited,9156,607.5,557
+2026-12-15,20,HATHY,Hathway Investment Nepal Limited,9213,412.7,314
+2026-12-15,19,PCBL,Prime Commercial Bank Ltd.,357,274.0,323
+2026-12-15,18,KAHL,Kalanga Hydro Limited,9346,391.0,325
+2026-12-15,17,SOPL,Sopan Pharmaceuticals Limited,9336,491.0,336
+2026-12-15,16,HBL,Himalayan Bank Limited,134,206.8,337
+2026-12-15,15,BENH,Beni Hydropower Project Limited,9356,708.0,381
+2026-12-15,14,SOHL,Solu Hydropower Limited,9311,597.8,408
+2026-12-15,13,GBIME,Global IME Bank Limited,341,281.4,413
+2026-12-15,12,SGHC,Swet-Ganga Hydropower & Construction Limited ,8100,364.5,420
+2026-12-15,11,SHIVM,SHIVAM CEMENTS LTD,2809,661.8,427
+2026-12-15,10,GVL,Green Ventures Limited,8045,444.0,440
+2026-12-15,9,PHCL,Peoples Hydropower Company Limited,8133,377.9,454
+2026-12-15,8,HDL,Himalayan Distillery Limited,235,1291.0,473
+2026-12-15,7,SGHL,Sanigad Hydro Limited,9345,443.3,494
+2026-12-15,6,SHL,Soaltee Hotel Limited,147,562.0,543
+2026-12-15,5,HRL,Himalayan Reinsurance Limited,9234,416.5,614
+2026-12-15,4,SHPC,Sanima Mai Hydropower Ltd.,591,567.0,630
+2026-12-15,3,CFCL,Central Finance Co. Ltd.,245,537.0,706
+2026-12-15,2,NIMB,Nepal Investment Mega Bank Limited,132,214.4,710
+2026-12-15,1,TAMOR,Sanima Middle Tamor Hydropower Limited,9156,609.0,743
 2026-12-11,20,SAHAS,Sahas Urja Limited,8021,747.2,284
 2026-12-11,19,TPKHL,Taksar Pikhuwa Khola Hydropower Limited,9343,407.1,289
 2026-12-11,18,SHIVM,SHIVAM CEMENTS LTD,2809,660.9,291

@@ -1,24 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,closing_price,turnover_npr
-2026-12-15,20,SANIMA,Sanima Bank Limited,171,404.9,18908396.5
-2026-12-15,19,NGPL,Ngadi Group Power Ltd.,2743,386.3,19067622.7
-2026-12-15,18,NMB,NMB Bank Limited,238,278.1,20456990.7
-2026-12-15,17,MSHL,Mid Solu Hydropower Limited,9215,547.2,21485216.9
-2026-12-15,16,LBBL,Lumbini Bikas Bank Ltd.,358,517.0,23349612.7
-2026-12-15,15,GHL,Ghalemdi Hydro Limited,2806,310.6,23921342.8
-2026-12-15,14,GVL,Green Ventures Limited,8045,448.2,23967836.6
-2026-12-15,13,NRN,NRN Infrastructure and Development Limited,2898,1357.0,25581649.1
-2026-12-15,12,NIMB,Nepal Investment Mega Bank Limited,132,212.2,26404630.9
-2026-12-15,11,PCBL,Prime Commercial Bank Ltd.,357,275.0,27170216.9
-2026-12-15,10,HDL,Himalayan Distillery Limited,235,1294.0,31610765.3
-2026-12-15,9,RSML,Reliance Spinning Mills Limited,9306,2735.0,34823273.8
-2026-12-15,8,CFCL,Central Finance Co. Ltd.,245,560.0,36362282.8
-2026-12-15,7,SBL,Siddhartha Bank Limited,145,433.3,40928811.9
-2026-12-15,6,PHCL,Peoples Hydropower Company Limited,8133,378.0,43477126.7
-2026-12-15,5,SHL,Soaltee Hotel Limited,147,559.0,44130978.7
-2026-12-15,4,SGHC,Swet-Ganga Hydropower & Construction Limited ,8100,364.0,46314877.6
-2026-12-15,3,SHPC,Sanima Mai Hydropower Ltd.,591,569.0,57555115.3
-2026-12-15,2,SHIVM,SHIVAM CEMENTS LTD,2809,660.0,62915254.9
-2026-12-15,1,TAMOR,Sanima Middle Tamor Hydropower Limited,9156,607.5,79550446.2
+2026-12-15,20,GBIME,Global IME Bank Limited,341,281.4,41674042.0
+2026-12-15,19,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,166,861.0,41938162.3
+2026-12-15,18,KBL,Kumari Bank Limited,142,233.4,42965326.3
+2026-12-15,17,GHL,Ghalemdi Hydro Limited,2806,308.3,44393281.8
+2026-12-15,16,RSML,Reliance Spinning Mills Limited,9306,2706.0,47047144.5
+2026-12-15,15,SAHAS,Sahas Urja Limited,8021,742.0,47222546.8
+2026-12-15,14,SANIMA,Sanima Bank Limited,171,406.5,51674150.2
+2026-12-15,13,SBL,Siddhartha Bank Limited,145,435.0,54916691.6
+2026-12-15,12,HDL,Himalayan Distillery Limited,235,1291.0,55888333.2
+2026-12-15,11,ADBL,Agricultural Development Bank Limited,397,357.0,56451697.1
+2026-12-15,10,SGHC,Swet-Ganga Hydropower & Construction Limited ,8100,364.5,57687121.6
+2026-12-15,9,PHCL,Peoples Hydropower Company Limited,8133,377.9,59269983.8
+2026-12-15,8,RBBD89,6% RBBL Debenture 2089,9359,1130.0,60638297.5
+2026-12-15,7,NRN,NRN Infrastructure and Development Limited,2898,1366.0,73540997.4
+2026-12-15,6,SHL,Soaltee Hotel Limited,147,562.0,88924336.2
+2026-12-15,5,NIMB,Nepal Investment Mega Bank Limited,132,214.4,93308040.4
+2026-12-15,4,TAMOR,Sanima Middle Tamor Hydropower Limited,9156,609.0,102790220.5
+2026-12-15,3,SHIVM,SHIVAM CEMENTS LTD,2809,661.8,131609146.5
+2026-12-15,2,SHPC,Sanima Mai Hydropower Ltd.,591,567.0,135097251.3
+2026-12-15,1,CFCL,Central Finance Co. Ltd.,245,537.0,185949078.4
 2026-12-11,20,SOHL,Solu Hydropower Limited,9311,609.0,39841402.4
 2026-12-11,19,BHCL,Bikash Hydropower Company Limited,9267,558.6,40801006.9
 2026-12-11,18,SAHAS,Sahas Urja Limited,8021,747.2,43189143.8
