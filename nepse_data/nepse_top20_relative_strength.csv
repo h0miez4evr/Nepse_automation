@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,percentage_change,point_change,market_avg_pct_change,relative_strength
+2026-12-17,20,NIBSF2,NIBL Samriddhi Fund -2,4949,8.99,8.99,1.58,0.14,0.84,0.74
+2026-12-17,19,PBD93,"6.25% Prime Bank Debenture, 2093",9354,1160.0,1160.0,1.58,18.0,0.84,0.74
+2026-12-17,18,FMDBL,First Micro Finance Laghubitta Bittiya Sanstha Limited,490,638.0,638.0,1.59,10.0,0.84,0.75
+2026-12-17,17,NICGF2,NIC ASIA Growth Fund-2,9236,8.93,8.93,1.71,0.15,0.84,0.87
+2026-12-17,16,MLBSL,Mahila Lagubitta Bittiya Sanstha Limited ,2925,1019.0,1019.0,1.9,19.0,0.84,1.06
+2026-12-17,15,LUK,Laxmi Unnati Kosh,2902,9.7,9.7,2.0,0.19,0.84,1.16
+2026-12-17,14,CKHL,Chirkhwa Hydropower Limited ,9232,432.5,432.5,2.0,8.5,0.84,1.16
+2026-12-17,13,SGHL,Sanigad Hydro Limited,9345,453.0,453.0,2.3,10.2,0.84,1.46
+2026-12-17,12,SHLB,Shrijanshil Laghubitta Bittiya Sanstha Limited,8132,1230.0,1230.0,2.3,27.7,0.84,1.46
+2026-12-17,11,ICFCD88,9% ICFC Finance Limited Debenture 2088,9249,1230.0,1230.0,2.47,29.7,0.84,1.63
+2026-12-17,10,KAHL,Kalanga Hydro Limited,9346,397.0,397.0,2.48,9.6,0.84,1.64
+2026-12-17,9,USHL,Upper Syange Hydropower Limited,9192,469.9,469.9,2.6,11.9,0.84,1.76
+2026-12-17,8,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,2829,1334.0,1334.0,2.62,34.0,0.84,1.78
+2026-12-17,7,MKJC,Mailung Khola Jal Vidhyut Company Limited,8005,283.0,283.0,2.95,8.1,0.84,2.11
+2026-12-17,6,LSD92,7% Laxmi Sunrise Debenture 2092,9355,1205.0,1205.0,2.98,34.9,0.84,2.14
+2026-12-17,5,UMHL,United Modi Hydropower Ltd.,2760,510.0,510.0,3.24,16.0,0.84,2.4
+2026-12-17,4,SIPD,Shikhar power Development Limited,9329,532.0,532.0,3.54,18.2,0.84,2.7
+2026-12-17,3,NMBUR93/94,NMB Energy Bond 4% - 2093/94 ,8105,941.7,941.7,3.69,33.5,0.84,2.85
+2026-12-17,2,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,9161,4840.0,4840.0,3.84,179.0,0.84,3.0
+2026-12-17,1,LSH12,LS Horizon 12,9350,9.48,9.48,4.18,0.38,0.84,3.34
 2026-12-16,20,PFL,Pokhara Finance Ltd.,236,293.9,293.9,2.05,5.9,0.98,1.07
 2026-12-16,19,TPKHL,Taksar Pikhuwa Khola Hydropower Limited,9343,412.0,412.0,2.23,9.0,0.98,1.25
 2026-12-16,18,PBLD87,8.5% Prabhu Bank Debenture 2087,4962,1140.0,1140.0,2.24,25.0,0.98,1.26
