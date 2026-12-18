@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,point_change,percentage_change
+2026-12-18,20,NIFRAGED,Nifra Green Energy Debenture 6% - 2088/89,9261,1125.0,1125.0,25.0,2.27
+2026-12-18,19,SAIL,Shreenagar Agritech Industries Limited,9301,785.1,785.1,19.1,2.49
+2026-12-18,18,NWCL,Nepal Warehousing Company Limited ,9233,379.9,379.9,9.4,2.54
+2026-12-18,17,JSLBB,Janautthan Samudayic Laghubitta Bittya Sanstha Limited,695,803.0,803.0,20.0,2.55
+2026-12-18,16,OMPL,Om Megashree Pharmaceuticals Limited,9256,600.0,600.0,15.0,2.56
+2026-12-18,15,SGHL,Sanigad Hydro Limited,9345,465.0,465.0,12.0,2.65
+2026-12-18,14,MEPDL,Mount Everest Power Development Limited,9352,574.0,574.0,15.0,2.68
+2026-12-18,13,TPKHL,Taksar Pikhuwa Khola Hydropower Limited,9343,423.0,423.0,11.1,2.69
+2026-12-18,12,BJHL,Bhujung Hydropower Limited,9322,483.0,483.0,13.0,2.77
+2026-12-18,11,RBBD2088,7% RBBL Debenture 2088,9264,1177.0,1177.0,32.5,2.84
+2026-12-18,10,SBLD2091,7.25% SBL Debenture 2091,9271,1235.0,1235.0,35.0,2.92
+2026-12-18,9,SLCF,Sanima Large Cap Fund,2923,9.4,9.4,0.27,2.96
+2026-12-18,8,SBID2090,7% Nepal SBI Bank Debenture 2090,9289,1236.0,1236.0,36.0,3.0
+2026-12-18,7,ULBSL,Upakar Laghubitta Bittiya Sanstha Limited,8063,2500.0,2500.0,80.0,3.31
+2026-12-18,6,KAHL,Kalanga Hydro Limited,9346,411.5,411.5,14.5,3.65
+2026-12-18,5,APHL,Appolo Hydropower Limited,9337,536.0,536.0,21.0,4.08
+2026-12-18,4,YMHL,Yambaling Hydropower Limited,9342,428.0,428.0,19.0,4.65
+2026-12-18,3,SYPNL,SY Panel Nepal Limited,9303,1109.0,1109.0,51.2,4.84
+2026-12-18,2,CKHL,Chirkhwa Hydropower Limited ,9232,462.0,462.0,29.5,6.82
+2026-12-18,1,ALBSL,Asha Laghubitta Bittiya Sanstha Ltd,2807,1080.0,1080.0,80.0,8.0
 2026-12-17,20,NIBSF2,NIBL Samriddhi Fund -2,4949,8.99,8.99,0.14,1.58
 2026-12-17,19,PBD93,"6.25% Prime Bank Debenture, 2093",9354,1160.0,1160.0,18.0,1.58
 2026-12-17,18,FMDBL,First Micro Finance Laghubitta Bittiya Sanstha Limited,490,638.0,638.0,10.0,1.59
