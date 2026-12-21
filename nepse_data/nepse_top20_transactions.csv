@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,total_trades
+2026-12-21,20,HBL,Himalayan Bank Limited,134,204.8,375
+2026-12-21,19,TPKHL,Taksar Pikhuwa Khola Hydropower Limited,9343,428.1,376
+2026-12-21,18,PCIL,Palpa Cement Industries Limited,9330,500.0,389
+2026-12-21,17,SOPL,Sopan Pharmaceuticals Limited,9336,511.0,399
+2026-12-21,16,HATHY,Hathway Investment Nepal Limited,9213,411.9,401
+2026-12-21,15,YMHL,Yambaling Hydropower Limited,9342,440.0,405
+2026-12-21,14,SOHL,Solu Hydropower Limited,9311,582.2,413
+2026-12-21,13,BENH,Beni Hydropower Project Limited,9356,710.9,429
+2026-12-21,12,PHCL,Peoples Hydropower Company Limited,8133,366.2,442
+2026-12-21,11,SYPNL,SY Panel Nepal Limited,9303,1104.0,447
+2026-12-21,10,GHL,Ghalemdi Hydro Limited,2806,304.1,491
+2026-12-21,9,HRL,Himalayan Reinsurance Limited,9234,410.9,511
+2026-12-21,8,KAHL,Kalanga Hydro Limited,9346,414.9,529
+2026-12-21,7,GBIME,Global IME Bank Limited,341,284.9,546
+2026-12-21,6,SHIVM,SHIVAM CEMENTS LTD,2809,648.0,608
+2026-12-21,5,NIMB,Nepal Investment Mega Bank Limited,132,217.0,608
+2026-12-21,4,SIPD,Shikhar power Development Limited,9329,565.0,622
+2026-12-21,3,SAHAS,Sahas Urja Limited,8021,771.4,699
+2026-12-21,2,SGHL,Sanigad Hydro Limited,9345,458.0,751
+2026-12-21,1,NBL,Nepal Bank Limited,517,308.0,799
 2026-12-18,20,API,Api Power Company Ltd.,697,313.0,309
 2026-12-18,19,NABIL,Nabil Bank Limited,131,552.0,309
 2026-12-18,18,HBL,Himalayan Bank Limited,134,205.8,315

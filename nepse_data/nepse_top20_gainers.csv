@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,point_change,percentage_change
+2026-12-21,20,BHPL,Barahi Hydropower Public Limited,9135,413.0,413.0,6.9,1.7
+2026-12-21,19,JBBD87,Jyoti Bikash Bank Bond 2087,8020,1180.0,1180.0,20.0,1.72
+2026-12-21,18,MBLD87,8.5% Machhapuchchhre Debenture 2087,7985,1145.0,1145.0,19.8,1.76
+2026-12-21,17,SOPL,Sopan Pharmaceuticals Limited,9336,511.0,511.0,9.0,1.79
+2026-12-21,16,LLBS,Laxmi Laghubitta Bittiya Sanstha Ltd.,618,767.5,767.5,13.99,1.86
+2026-12-21,15,NIBLGF,NIBL Growth Fund,9138,9.23,9.23,0.18,1.99
+2026-12-21,14,RMF2,RBB Mutual Fund 2,9178,9.5,9.5,0.19,2.04
+2026-12-21,13,SKHL,Super Khudi Hydropower Limited,9323,600.0,600.0,13.0,2.21
+2026-12-21,12,NIBLSTF,NIBL Stable Fund,9244,8.9,8.9,0.2,2.3
+2026-12-21,11,SIGS3,Siddhartha Investment Growth Scheme 3,9182,10.85,10.85,0.25,2.36
+2026-12-21,10,MFIL,Manjushree Finance Ltd.,516,686.1,686.1,16.1,2.4
+2026-12-21,9,BJHL,Bhujung Hydropower Limited,9322,494.7,494.7,11.7,2.42
+2026-12-21,8,MABEL,Mabilung Energy Limited,9287,471.0,471.0,12.0,2.61
+2026-12-21,7,SAGF,Sanima Growth Fund,9139,9.4,9.4,0.25,2.73
+2026-12-21,6,YMHL,Yambaling Hydropower Limited,9342,440.0,440.0,12.0,2.8
+2026-12-21,5,HFIN,Hotel Forest Inn Limited,9308,468.0,468.0,13.3,2.93
+2026-12-21,4,EBLD86,Everest Bank Limited,8044,1140.0,1140.0,32.8,2.96
+2026-12-21,3,SAIL,Shreenagar Agritech Industries Limited,9301,810.0,810.0,24.9,3.17
+2026-12-21,2,ULBSL,Upakar Laghubitta Bittiya Sanstha Limited,8063,2640.0,2640.0,140.0,5.6
+2026-12-21,1,SIPD,Shikhar power Development Limited,9329,565.0,565.0,34.5,6.5
 2026-12-18,20,NIFRAGED,Nifra Green Energy Debenture 6% - 2088/89,9261,1125.0,1125.0,25.0,2.27
 2026-12-18,19,SAIL,Shreenagar Agritech Industries Limited,9301,785.1,785.1,19.1,2.49
 2026-12-18,18,NWCL,Nepal Warehousing Company Limited ,9233,379.9,379.9,9.4,2.54
