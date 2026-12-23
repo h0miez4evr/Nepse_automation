@@ -1,4 +1,24 @@
 trading_day,rank,symbol,security_name,security_id,last_traded_price,closing_price,percentage_change,point_change,market_avg_pct_change,relative_strength
+2026-12-23,20,NMBMF,NMB  Microfinance Bittiya Sanstha Ltd.,704,581.0,581.0,1.93,11.0,1.0,0.93
+2026-12-23,19,SFMF,Sunrise First Mutual Fund,2877,9.85,9.85,1.97,0.19,1.0,0.97
+2026-12-23,18,PRVU,Prabhu  Bank Limited,255,194.0,194.0,2.0,3.8,1.0,1.0
+2026-12-23,17,KBL,Kumari Bank Limited,142,240.8,240.8,2.03,4.8,1.0,1.03
+2026-12-23,16,LVF2,Laxmi Value Fund 2,9198,9.25,9.25,2.1,0.19,1.0,1.1
+2026-12-23,15,RAWA,Rawa Energy Development Limited,9181,425.8,425.8,2.11,8.8,1.0,1.11
+2026-12-23,14,BNL,Bottlers Nepal (Balaju) Limited,195,14537.0,14537.0,2.37,337.0,1.0,1.37
+2026-12-23,13,SBID2090,7% Nepal SBI Bank Debenture 2090,9289,1239.0,1239.0,2.4,29.0,1.0,1.4
+2026-12-23,12,RSY2,Reliable Samriddhi Yojana -2,9351,9.2,9.2,2.45,0.22,1.0,1.45
+2026-12-23,11,GBIME,Global IME Bank Limited,341,297.0,297.0,2.45,7.1,1.0,1.45
+2026-12-23,10,RNLI,Reliable Nepal Life Insurance Limited,9199,443.0,443.0,2.55,11.0,1.0,1.55
+2026-12-23,9,NBF2,NABIL BALANCED FUND-2,2835,9.25,9.25,2.66,0.24,1.0,1.66
+2026-12-23,8,LSL,Laxmi Sunrise Bank Limited,141,291.9,291.9,2.78,7.9,1.0,1.78
+2026-12-23,7,KEF,Kumari Equity Fund,2933,9.93,9.93,2.9,0.28,1.0,1.9
+2026-12-23,6,JSLBB,Janautthan Samudayic Laghubitta Bittya Sanstha Limited,695,779.0,779.0,2.91,22.0,1.0,1.91
+2026-12-23,5,NICBF,NIC Asia Balanced Fund,2863,9.34,9.34,2.98,0.27,1.0,1.98
+2026-12-23,4,LBBLD89,11% L.B.B.L. Debenture 2089,9197,1344.0,1344.0,2.99,39.0,1.0,1.99
+2026-12-23,3,GBILD86/87,Global IME Bank Limited Debenture 2086/87,8004,1184.5,1184.5,3.0,34.5,1.0,2.0
+2026-12-23,2,LSH12,LS Horizon 12,9350,9.38,9.38,3.65,0.33,1.0,2.65
+2026-12-23,1,BGWT,Bhagawati Hydropower Development Company Limited,9214,467.0,467.0,6.16,27.1,1.0,5.16
 2026-12-22,20,LSL,Laxmi Sunrise Bank Limited,141,284.0,284.0,2.56,7.1,1.07,1.49
 2026-12-22,19,RSDC,RSDC Laghubitta Bittiya Sanstha Ltd.,2748,570.0,570.0,2.61,14.5,1.07,1.54
 2026-12-22,18,SNORL,Snow Rivers Limited,9344,741.9,741.9,2.61,18.9,1.07,1.54
